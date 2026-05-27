@@ -1,0 +1,199 @@
+{
+    "Mappings": {
+        "Town": {
+            "Entries": [
+                {
+                    "HoverName": "Railroad/Spa",
+                    "Locations": [
+                        "BathHouse_Entry",
+                        "BathHouse_MensLocker",
+                        "BathHouse_WomensLocker",
+                        "BathHouse_Pool"
+                    ]
+                },
+                {
+                    "HoverName": "Farm/Default",
+                    "Locations": [
+                        "Barn",
+                        "Coop",
+                        "Deluxe Barn",
+                        "Deluxe Coop",
+                        "Shed",
+                        "Big Shed",
+                        "FarmHouse",
+                        "FarmCave",
+                        "Greenhouse",
+                        "Cellar",
+                        "Cellar2",
+                        "Cellar3",
+                        "Cellar4",
+                        "Cellar5",
+                        "Cellar6",
+                        "Cellar7",
+                        "Cellar8"
+                    ]
+                },
+                {
+                    "HoverName": "Beach/FishShop_ExtendedHours",
+                    "Locations": [
+                        "BoatTunnel",
+                        "Submarine"
+                    ]
+                },
+                {
+                    "HoverName": "Beach/FishShop",
+                    "Locations": [
+                        "BoatTunnel",
+                        "Submarine"
+                    ]
+                },
+                {
+                    "HoverName": "Town/Trailer",
+                    "Locations": [
+                        "Trailer_Big"
+                    ]
+                },
+                {
+                    "HoverName": "Town/Sewer",
+                    "Locations": [
+                        "BugLand"
+                    ]
+                },
+                {
+                    "HoverName": "Town/MovieTheater_CommunityCenterRoute",
+                    "Locations": [
+                        "MovieTheater"
+                    ]
+                },
+                {
+                    "HoverName": "Town/Museum",
+                    "Locations": [
+                        "ArchaeologyHouse"
+                    ]
+                },
+                {
+                    "HoverName": "Town/PierreStore_ExtendedHours",
+                    "Locations": [
+                        "SeedShop",
+                        "Sunroom"
+                    ]
+                },
+                {
+                    "HoverName": "Town/PierreStore",
+                    "Locations": [
+                        "SeedShop",
+                        "Sunroom"
+                    ]
+                },
+                {
+                    "HoverName": "Town/Hospital",
+                    "Locations": [
+                        "HarveyRoom"
+                    ]
+                },
+                {
+                    "HoverName": "Town/AlexHouse",
+                    "Locations": [
+                        "JoshHouse"
+                    ]
+                },
+                {
+                    "HoverName": "Town/ManorHouse",
+                    "Locations": [
+                        "LewisBasement"
+                    ]
+                },
+                {
+                    "HoverName": "Forest/MarnieRanch",
+                    "Locations": [
+                        "AnimalShop"
+                    ]
+                },
+                {
+                    "HoverName": "Forest/SewerPipe",
+                    "Locations": [
+                        "Sewer"
+                    ]
+                },
+                {
+                    "HoverName": "Forest/WizardTower",
+                    "Locations": [
+                        "WizardHouseBasement"
+                    ]
+                },
+                {
+                    "HoverName": "SecretWoods/Default",
+                    "Locations": [
+                        "Woods"
+                    ]
+                },
+                {
+                    "HoverName": "Mountain/Carpenter",
+                    "Locations": [
+                        "ScienceHouse",
+                        "SebastianRoom"
+                    ]
+                },
+                {
+                    "HoverName": "Mountain/Mines",
+                    "Locations": [
+                        "Mine"
+                    ]
+                },
+                {
+                    "HoverName": "Desert/Default",
+                    "Locations": [
+                        "SandyHouse",
+                        "DesertFestival",
+                        "SkullCave",
+                        "Club"
+                    ]
+                },
+                {
+                    "HoverName": "GingerIsland/Default",
+                    "Locations": [
+                        "IslandEast",
+                        "IslandFarmCave",
+                        "IslandFarmHouse",
+                        "IslandFieldOffice",
+                        "IslandHut",
+                        "IslandNorth",
+                        "IslandNorthCave1",
+                        "IslandShrine",
+                        "IslandSouth",
+                        "IslandSouthEast",
+                        "IslandSouthEastCave",
+                        "IslandWest",
+                        "IslandWestCave1",
+                        "Caldera",
+                        "QiNutRoom"
+                    ]
+                }
+            ]
+        },
+        "GingerIsland": {
+            "Entries": [
+                {
+                    "HoverName": "GingerIsland/Default",
+                    "Locations": [
+                        "IslandEast",
+                        "IslandFarmCave",
+                        "IslandFarmHouse",
+                        "IslandFieldOffice",
+                        "IslandHut",
+                        "IslandNorth",
+                        "IslandNorthCave1",
+                        "IslandShrine",
+                        "IslandSouth",
+                        "IslandSouthEast",
+                        "IslandSouthEastCave",
+                        "IslandWest",
+                        "IslandWestCave1",
+                        "Caldera",
+                        "QiNutRoom"
+                    ]
+                }
+            ]
+        }       
+    }
+}
